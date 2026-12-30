@@ -1,2 +1,2 @@
 This is the 4th sample file 
-this file belongs to the temp branch.
+this file belongs to both main and temp branch.
